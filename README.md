@@ -1,4 +1,4 @@
-# Packfolio 1.9.0
+# Packfolio 1.9.1
 
 Eigenständige Packlisten-App für Safari, bereitgestellt über GitHub Pages.
 
@@ -49,3 +49,5 @@ Der Vorlageneditor öffnet sich über „Bearbeiten“. Neue Vorlagen erscheinen
 ## Oberfläche in 1.9.0
 
 „Weiterpacken“ öffnet die aktuelle Reise. In der Packliste zeigt „Nur offene“ die ausstehenden Gegenstände. Die Reisevorschau zählt auch die ausgewählten Gegenstände aus „Aus Vergessenem lernen“.
+
+Reisezeilen öffnen die Packliste. Über das Menü (…) kannst du eine Reise wiederverwenden, archivieren oder löschen.

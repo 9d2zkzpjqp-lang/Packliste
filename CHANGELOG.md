@@ -1,3 +1,7 @@
+# 1.9.1 – Reiseübersicht
+
+Lesbare Reisekachel, kompakte Reisezeilen und Verwaltungsaktionen im Menü. Die aktuelle Reise erscheint einmal.
+
 # 1.9.0 – Neue Oberfläche
 
 - Aktuelle Reise mit Abreisedatum und Fortschritt auf der Startseite.

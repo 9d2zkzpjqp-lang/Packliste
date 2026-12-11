@@ -6,8 +6,10 @@
 - **1.9.2:** Hinweis in den Ergänzungsvorschlägen gekürzt.
 - **1.9.1:** Reiseübersicht und Kontrast überarbeitet.
 - **1.9.0:** Neue Oberfläche für Reisen, Packliste, Reiseanlage und Vorlagen.
+- **1.9.4:** PDF-Spalten und doppelte Anlassauswahl korrigiert. Kennzeichnung persönlicher Standards im Lexikon.
 - **1.9.3:** Immer einpacken und gemeinsame Reisevorschau umgesetzt.
-- **Danach:** Zuletzt verwendete Gegenstände im Hinzufügen-Dialog und Praxistest der Datenübernahme.
+- **1.9.5:** Verwaltungsansichten vereinheitlicht.
+- **1.9.6 (geplant):** Zuletzt verwendete Gegenstände im Hinzufügen-Dialog und Praxistest der Datenübernahme.
 - **2.0:** Abreise- und Rückreisechecklisten.
 - **Später:** Synchronisierung, Reiseunterlagen, Web Push/Pushover.
 

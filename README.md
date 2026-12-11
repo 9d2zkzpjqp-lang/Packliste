@@ -1,4 +1,4 @@
-# Packfolio 1.9.3
+# Packfolio 1.9.5
 
 Eigenständige Packlisten-App für Safari, bereitgestellt über GitHub Pages.
 
@@ -56,3 +56,10 @@ Unter „Passende Ergänzungen“ kennzeichnet ✓ die Vorschläge, die schon au
 
 ## Immer einpacken
 Im Lexikon beim Gegenstand Standardmenge und „Immer einpacken“ speichern. Beim Reiseanlegen lassen sich Standards für diese Reise ganz abwählen. Die aufklappbare Vorschau zeigt Namen und Mengen. Bei Überschneidungen gilt die höchste Menge. Direktes Wiederverwenden im Reisemenü erstellt weiterhin eine Kopie.
+
+PDF-Spalten werden anhand der tatsächlichen Zeilenhöhen ausgeglichen. Die Eigenschaft für festliche Reisen heißt „Festlicher Anlass / Hochzeit“.
+
+„Immer einpacken“ ist direkt bei der Standardmenge im Lexikon sichtbar.
+
+## Verwaltung
+In den Einstellungen führen Menüzeilen zu Lexikon, Vorlagen, Kategorien und zur Datensicherung. Tippe auf einen Vorlagen- oder Kategorienamen zum Bearbeiten. Über „Sortieren“ lässt sich die Kategorienreihenfolge ändern. Weitere Aktionen liegen im Menü (…). Reisen lassen sich über ihr jeweiliges Menü umbenennen.

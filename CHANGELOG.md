@@ -1,3 +1,15 @@
+# 1.9.5 – Einheitliche Verwaltung
+
+- Einstellungen gruppiert, Vorlagen und Kategorien direkt über ihren Namen bearbeitbar.
+- Eigener Sortiermodus für Kategorien. Weitere Aktionen im Lexikoneditor über das Optionsmenü.
+- Umbenennen im Menü der jeweiligen Reise.
+
+# 1.9.4 – PDF, Reiseeigenschaften und Lexikon
+
+- „Immer einpacken“ ist direkt bei der Standardmenge im Lexikon sichtbar.
+
+- Ausgewogene Spalten im PDF. Festliche Anlässe und Hochzeit zu einer Auswahl zusammengeführt.
+
 # 1.9.3 – Immer einpacken
 
 - Persönliche Standards mit Menge, Auswahl je Reise und gemeinsamer Berechnung für Vorschau und Packliste. Kategorien aus der gewählten Reise oder Vorlage haben Vorrang.

@@ -1,4 +1,4 @@
-# Packfolio 1.8.4
+# Packfolio 1.9.0
 
 Eigenständige Packlisten-App für Safari, bereitgestellt über GitHub Pages.
 
@@ -45,3 +45,7 @@ Version 1.8.3: Einheitliche Packfolio-Dialoge statt Browser-Prompts und -Bestät
 ## Version 1.8.4
 
 Der Vorlageneditor öffnet sich über „Bearbeiten“. Neue Vorlagen erscheinen nach „Vorlage speichern“ in der Liste. „Abbrechen“ verwirft den Entwurf.
+
+## Oberfläche in 1.9.0
+
+„Weiterpacken“ öffnet die aktuelle Reise. In der Packliste zeigt „Nur offene“ die ausstehenden Gegenstände. Die Reisevorschau zählt auch die ausgewählten Gegenstände aus „Aus Vergessenem lernen“.

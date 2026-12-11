@@ -1,3 +1,10 @@
+# 1.9.0 – Neue Oberfläche
+
+- Aktuelle Reise mit Abreisedatum und Fortschritt auf der Startseite.
+- Kompakte Reiseübersicht, überarbeitete Packliste und Filter für offene Gegenstände.
+- Überarbeitete Dialoge und Vorlagenbearbeitung mit sichtbaren Speicheraktionen.
+- Reisevorschau berücksichtigt ausgewählte vergessene Gegenstände.
+
 # 1.8.4 – Vorlageneditor
 
 - Namenskonflikt behoben, der das Öffnen des Editors verhinderte.

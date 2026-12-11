@@ -1,4 +1,4 @@
-# Packfolio 1.9.1
+# Packfolio 1.9.3
 
 Eigenständige Packlisten-App für Safari, bereitgestellt über GitHub Pages.
 
@@ -51,3 +51,8 @@ Der Vorlageneditor öffnet sich über „Bearbeiten“. Neue Vorlagen erscheinen
 „Weiterpacken“ öffnet die aktuelle Reise. In der Packliste zeigt „Nur offene“ die ausstehenden Gegenstände. Die Reisevorschau zählt auch die ausgewählten Gegenstände aus „Aus Vergessenem lernen“.
 
 Reisezeilen öffnen die Packliste. Über das Menü (…) kannst du eine Reise wiederverwenden, archivieren oder löschen.
+
+Unter „Passende Ergänzungen“ kennzeichnet ✓ die Vorschläge, die schon auf der Packliste stehen.
+
+## Immer einpacken
+Im Lexikon beim Gegenstand Standardmenge und „Immer einpacken“ speichern. Beim Reiseanlegen lassen sich Standards für diese Reise ganz abwählen. Die aufklappbare Vorschau zeigt Namen und Mengen. Bei Überschneidungen gilt die höchste Menge. Direktes Wiederverwenden im Reisemenü erstellt weiterhin eine Kopie.

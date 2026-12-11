@@ -1,3 +1,11 @@
+# 1.9.3 – Immer einpacken
+
+- Persönliche Standards mit Menge, Auswahl je Reise und gemeinsamer Berechnung für Vorschau und Packliste. Kategorien aus der gewählten Reise oder Vorlage haben Vorrang.
+
+# 1.9.2 – Passende Ergänzungen
+
+- Kurzer Hinweis „✓ Schon auf der Packliste“ unter der Überschrift.
+
 # 1.9.1 – Reiseübersicht
 
 Lesbare Reisekachel, kompakte Reisezeilen und Verwaltungsaktionen im Menü. Die aktuelle Reise erscheint einmal.

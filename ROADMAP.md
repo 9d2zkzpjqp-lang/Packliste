@@ -1,6 +1,7 @@
 # Packfolio – Roadmap
 
 - **1.8.3:** Vorlagen- und Kategorienverwaltung (umgesetzt).
+- **1.8.4:** Vorlageneditor repariert und Speichern neuer Vorlagen korrigiert.
 - **1.8.x:** Praxistest iPhone Safari; Verbesserungen der Verwaltungsdialoge.
 - **1.9:** Immer einpacken, zuletzt verwendet, Vergessenes.
 - **2.0:** Abreise- und Rückreisechecklisten.

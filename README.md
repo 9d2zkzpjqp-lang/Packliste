@@ -1,4 +1,4 @@
-# Packfolio 1.8.3
+# Packfolio 1.8.4
 
 Eigenständige Packlisten-App für Safari, bereitgestellt über GitHub Pages.
 
@@ -41,3 +41,7 @@ Unter Einstellungen & Daten können Vorlagen und Kategorien bearbeitet werden. V
 
 
 Version 1.8.3: Einheitliche Packfolio-Dialoge statt Browser-Prompts und -Bestätigungen, Toast-Meldungen, verbesserte Vorlagen-Duplizierung und Scrollpositions-Erhalt.
+
+## Version 1.8.4
+
+Der Vorlageneditor öffnet sich über „Bearbeiten“. Neue Vorlagen erscheinen nach „Vorlage speichern“ in der Liste. „Abbrechen“ verwirft den Entwurf.

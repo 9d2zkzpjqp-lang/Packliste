@@ -1,3 +1,8 @@
+# 1.8.4 – Vorlageneditor
+
+- Namenskonflikt behoben, der das Öffnen des Editors verhinderte.
+- Neue Vorlagen werden erst beim Speichern angelegt.
+
 # Packfolio 1.8.3
 
 - Visueller Vorlageneditor mit Kategorien, Gegenständen, Mengen und bewusstem Speichern.
